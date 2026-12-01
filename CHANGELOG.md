@@ -3,6 +3,20 @@ Change Log
 
 <!-- CHANGELOG_INSERT -->
 
+## Version 3.1.8 (2026-12-01)
+
+* Update Gradle to v9.9.3 ([#128](https://github.com/LikeTheSalad/aaper/pull/128))
+* Update android to v9.5.3 ([#127](https://github.com/LikeTheSalad/aaper/pull/127))
+* Update android to v9.5.2 ([#126](https://github.com/LikeTheSalad/aaper/pull/126))
+* Update Gradle to v9.9.2 ([#125](https://github.com/LikeTheSalad/aaper/pull/125))
+* Update dependency org.robolectric:robolectric to v4.18.1 ([#124](https://github.com/LikeTheSalad/aaper/pull/124))
+* Update dependency org.robolectric:robolectric to v4.18 ([#123](https://github.com/LikeTheSalad/aaper/pull/123))
+* Update Gradle to v9.9.1 ([#122](https://github.com/LikeTheSalad/aaper/pull/122))
+* Update dependency io.mockk:mockk to v1.14.12 ([#121](https://github.com/LikeTheSalad/aaper/pull/121))
+* Update Gradle to v9.9.0 ([#120](https://github.com/LikeTheSalad/aaper/pull/120))
+* Update dependency io.github.classgraph:classgraph to v5.0.2 ([#119](https://github.com/LikeTheSalad/aaper/pull/119))
+* Update android to v9.5.1 ([#118](https://github.com/LikeTheSalad/aaper/pull/118))
+
 ## Version 3.1.7 (2026-11-01)
 
 * Update android to v9.5.0 ([#115](https://github.com/LikeTheSalad/aaper/pull/115))
